@@ -2,14 +2,14 @@
 
 Cube stages use all profile contributions in the rolling last 365 days, including private activity totals visible on GitHub. Algorithm complexity uses commit contributions visible to the authenticated token in the rolling last 30 days.
 
-Shared endpoint (UTC): 2026-11-30T13:41:02.368Z.
-30-day start: 2026-10-31T13:41:02.368Z. 365-day start: 2025-11-30T13:41:02.368Z.
+Shared endpoint (UTC): 2026-12-07T13:26:00.423Z.
+30-day start: 2026-11-07T13:26:00.423Z. 365-day start: 2025-12-07T13:26:00.423Z.
 These explicit rolling windows may differ from the default profile graph's date range.
 
 | Account | Commits / 30 days | Contributions / 365 days | Stage | Algorithm |
 | --- | ---: | ---: | --- | --- |
-| [abdulrazzaq27](https://github.com/abdulrazzaq27) | 22 | 178 | 2 · 2×2 Silver Mirror Cube | Ortega PBL · diagonal / diagonal |
-| [osman-bin-nasir](https://github.com/osman-bin-nasir) | 29 | 882 | 4 · 3×3 Rubik’s Cube | Checkerboard |
+| [abdulrazzaq27](https://github.com/abdulrazzaq27) | 3 | 179 | 2 · 2×2 Silver Mirror Cube | Ortega PBL · diagonal / diagonal |
+| [osman-bin-nasir](https://github.com/osman-bin-nasir) | 55 | 914 | 4 · 3×3 Rubik’s Cube | T-perm |
 
 ## abdulrazzaq27
 
